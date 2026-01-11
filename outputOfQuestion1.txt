@@ -1,0 +1,42 @@
+7211048
+
+char occupies 1 bytes
+int occupies 4 bytes
+float occupies 4 bytes (if you remove the extra ",")
+
+a=33000b=inf
+4 4
+
+n=15
+
+4 0X0P+0n0 4.000000
+
+02
+
+p=1 q=1
+
+c=1
+
+I have robbed and killed...
+
+ans=1
+
+ans=200
+
+Pilots are on strike...
+
+k=100
+
+NO OUTPUT because the while loop had ;
+
+numbers from 2 till 256
+
+x=3 y=9 z=27
+
+x=4 z=1
+
+x=2 y=1 z=1
+
+x=2 y=2 z=1
+
+NO Output because either it gets continued or break
